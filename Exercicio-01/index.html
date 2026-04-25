@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Exercicio 01</title>
+    <style>
+        #circulo {
+            display: inline-block;
+            color: aqua;
+            background-color: aqua;
+            clip-path: circle(25px);
+            transition: all 0.3s ease;
+        }
+    </style>
+    <script>
+        function mudarCores() {
+            const circulo = document.getElementById('circulo');
+            circulo.style.backgroundColor = "#F54927";
+            circulo.style.color = "#F54927";
+        }
+
+    </script>
+</head>
+
+<body>
+    <button name="btn" onclick="mudarCores()">Clique aqui</button>
+    <div id="circulo">
+        <h1>aaaaa</h1>
+        <p>This is my first paragraph inside the body.</p>
+        <p>You can add multiple paragraphs to display more text.</p>
+    </div>
+</body>
+
+</html>
